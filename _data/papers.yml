@@ -41,14 +41,6 @@
   preprint: true
   url: https://arxiv.org/pdf/2603.06729
   summary: Investigating the safe operating range of neural navigation in dense crowds.
-- id: communication-efficient-decentralized-sa
-  title: 'Talk Less, Work More: Communication-Efficient Decentralized Stochastic Approximation'
-  authors: Tianyu Cao, Haixiang Sun, **Yang Xu**
-  venue: NeurIPS
-  year: 2026
-  preprint: false
-  url: https://openreview.net/pdf?id=1PWHsICnyE
-  summary: Reducing communication in decentralized stochastic approximation through local updates, with finite-time guarantees under Markovian sampling.
 - id: reliable-llm-evaluation
   title: 'Towards Reliable LLM Evaluation: Correcting the Winner''s Curse in Adaptive Benchmarking'
   authors: Jiefu Zhang\*, **Yang Xu\***, Haixiang Sun, Zihan Zhou, Tianyu Cao, Vaneet Aggarwal
@@ -65,6 +57,14 @@
   preprint: false
   url: https://arxiv.org/abs/2602.00474
   summary: Studying persistent and transient behavior in Markov-chain policy evaluation.
+- id: communication-efficient-decentralized-sa
+  title: 'Talk Less, Work More: Communication-Efficient Decentralized Stochastic Approximation'
+  authors: Tianyu Cao, Haixiang Sun, **Yang Xu**
+  venue: NeurIPS
+  year: 2026
+  preprint: false
+  url: https://openreview.net/pdf?id=1PWHsICnyE
+  summary: Reducing communication in decentralized stochastic approximation through local updates, with finite-time guarantees under Markovian sampling.
 - id: robust-q-learning
   title: Efficient Q-Learning and Actor–Critic Methods for Robust Average-Reward Reinforcement Learning
   authors: "**Yang Xu**, Swetha Ganesh, Vaneet Aggarwal"
