@@ -41,6 +41,14 @@
   preprint: true
   url: https://arxiv.org/pdf/2603.06729
   summary: Investigating the safe operating range of neural navigation in dense crowds.
+- id: communication-efficient-decentralized-sa
+  title: 'Talk Less, Work More: Communication-Efficient Decentralized Stochastic Approximation'
+  authors: Tianyu Cao, Haixiang Sun, **Yang Xu**
+  venue: NeurIPS
+  year: 2026
+  preprint: false
+  url: https://openreview.net/pdf?id=1PWHsICnyE
+  summary: Reducing communication in decentralized stochastic approximation through local updates, with finite-time guarantees under Markovian sampling.
 - id: reliable-llm-evaluation
   title: 'Towards Reliable LLM Evaluation: Correcting the Winner''s Curse in Adaptive Benchmarking'
   authors: Jiefu Zhang\*, **Yang Xu\***, Haixiang Sun, Zihan Zhou, Tianyu Cao, Vaneet Aggarwal
