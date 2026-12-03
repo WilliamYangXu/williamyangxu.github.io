@@ -64,7 +64,7 @@
   year: 2026
   preprint: false
   url: https://openreview.net/pdf?id=1PWHsICnyE
-  summary: Reducing communication in decentralized stochastic approximation through local updates, with finite-time guarantees under Markovian sampling.
+  summary: Reducing communication in decentralized stochastic approximation through local updates.
 - id: robust-q-learning
   title: Efficient Q-Learning and Actor–Critic Methods for Robust Average-Reward Reinforcement Learning
   authors: "**Yang Xu**, Swetha Ganesh, Vaneet Aggarwal"
