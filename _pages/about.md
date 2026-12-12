@@ -17,7 +17,9 @@ redirect_from:
     {% include research-links.html %}
   </div>
   <div class="profile-photo">
-    <img class="portrait" src="{{ '/images/profile.png' | relative_url }}" alt="William Yang Xu" width="220" height="220" fetchpriority="high">
+    <a class="portrait-link" href="{{ '/images/Profile_Pic.jpg' | relative_url }}" aria-label="View the full-size photo of William Yang Xu with his research poster">
+      <img class="portrait" src="{{ '/images/Profile_Pic.jpg' | relative_url }}" alt="William Yang Xu standing beside his research poster at NeurIPS" width="1536" height="1152" fetchpriority="high">
+    </a>
   </div>
 </header>
 

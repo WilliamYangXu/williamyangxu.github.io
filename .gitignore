@@ -18,3 +18,6 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# Local original; the identical published photo lives in images/.
+/Profile_Pic.jpg

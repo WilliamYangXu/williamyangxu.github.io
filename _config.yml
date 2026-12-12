@@ -23,7 +23,7 @@ repository               : "WilliamYangXu/williamyangxu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Profile_Pic.jpg"
   name             : "William Yang Xu"
   pronouns         : # example: "she/her"  
   bio              : "Reinforcement learning and reliable evaluation"
@@ -165,6 +165,7 @@ include:
   - _pages
   - files
 exclude:
+  - Profile_Pic.jpg # Local original; the site uses images/Profile_Pic.jpg.
   # Keep personal material and unused CV/publication templates out of the build.
   - _pages/personal.md
   - images/cats
