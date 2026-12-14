@@ -4,7 +4,7 @@ The homepage uses a compact research layout inspired by [Jon Barron's homepage](
 
 - Edit the introduction in `_pages/about.md` and the short biography in `_pages/bio.md`.
 - The profile photo is `images/Profile_Pic.jpg`, an unmodified copy of the local original. It keeps its full 4:3 frame beside the introduction on desktop and below it on smaller screens; clicking opens the full-size photo.
-- Edit publications in `_data/papers.yml`; both the homepage and `/publications/` show Preprints followed by Publications, each sorted by year from newest to oldest. Entries within a year retain their stored order because exact publication dates are not recorded. Summaries are short topic descriptions, not abstracts.
+- Edit papers in `_data/papers.yml`. The homepage and `/publications/` show the three most recent preprints followed by all publications, newest year first. Put newer preprints first within each year. Older entries stay in the data file.
 - Publications use a text-only layout with authors, venue, year, a paper link, and a short description.
 - Profile links live in `_includes/research-links.html`. The CV link currently uses the existing `files/William_Yang_Xu_resume.pdf`.
 - Styles live in `assets/css/research.css`. The layout is `_layouts/research.html`.
