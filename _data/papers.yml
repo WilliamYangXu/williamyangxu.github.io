@@ -9,14 +9,6 @@
   preprint: true
   url: https://arxiv.org/pdf/2609.33106
   summary: Reusing expertise to address data limitations in chip placement.
-- id: reliable-replay
-  title: Reliable Replay through Spatial Coherence in Online Continual Learning
-  authors: Haixiang Sun, Jiefu Zhang, Yinghao He, **Yang Xu**, Vaneet Aggarwal, Bharat Bhargava, Andrew L. Liu
-  venue: arXiv
-  year: 2026
-  preprint: true
-  url: https://arxiv.org/pdf/2609.33725
-  summary: Spatial coherence for replay in online continual learning.
 - id: selection-aware-stress-testing
   title: Selection-Aware Stress Testing for Interactive Agents
   authors: "**Yang Xu\\***, Chenang Li\\*, Jiefu Zhang, Haixiang Sun, Zhou Li, Vaneet Aggarwal"
@@ -26,6 +18,7 @@
   url: https://arxiv.org/pdf/2608.30916
   summary: Stress testing interactive agents while accounting for selection.
 - id: core-halo
+  hidden: true
   title: 'Core-Halo Decomposition: Decentralizing Large-Scale Fixed-Point Problems'
   authors: Haixiang Sun\*, **Yang Xu\***, Jiefu Zhang, Xudong Wu, Zihan Zhou, Jun He, Jiayu Chen
   venue: arXiv
@@ -34,6 +27,7 @@
   url: https://arxiv.org/pdf/2605.08681
   summary: Decomposing large-scale fixed-point problems for decentralized computation.
 - id: neural-navigation
+  hidden: true
   title: 'Don''t Freeze, Don''t Crash: Extending the Safe Operating Range of Neural Navigation in Dense Crowds'
   authors: Jiefu Zhang, **Yang Xu**, Vaneet Aggarwal
   venue: arXiv
@@ -41,6 +35,15 @@
   preprint: true
   url: https://arxiv.org/pdf/2603.06729
   summary: Investigating the safe operating range of neural navigation in dense crowds.
+- id: reliable-replay
+  title: Reliable Replay through Spatial Coherence in Online Continual Learning
+  authors: Haixiang Sun, Jiefu Zhang, Yinghao He, **Yang Xu**, Vaneet Aggarwal, Bharat Bhargava, Andrew L. Liu
+  venue: ICLR
+  year: 2027
+  to_appear: true
+  preprint: false
+  url: https://arxiv.org/pdf/2609.33725
+  summary: Spatial coherence for replay in online continual learning.
 - id: reliable-llm-evaluation
   title: 'Towards Reliable LLM Evaluation: Correcting the Winner''s Curse in Adaptive Benchmarking'
   authors: Jiefu Zhang\*, **Yang Xu\***, Haixiang Sun, Zihan Zhou, Tianyu Cao, Vaneet Aggarwal

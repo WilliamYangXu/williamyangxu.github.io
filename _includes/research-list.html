@@ -4,7 +4,7 @@
   {% assign paper_heading = include.paper_heading | default: 'h4' %}
   {% for section in sections %}
     {% if section == 'Preprints' %}
-      {% assign papers = site.data.papers | where: 'preprint', true %}
+      {% assign papers = site.data.papers | where: 'preprint', true | where_exp: 'paper', 'paper.hidden != true' %}
       {% assign section_title = 'Recent preprints' %}
       {% assign preprints_shown = 0 %}
     {% else %}
@@ -30,7 +30,7 @@
       <{{ paper_heading }} id="{{ paper.id }}-title"><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></{{ paper_heading }}>
       <div class="paper-authors">{{ paper.authors | markdownify }}</div>
       <div class="paper-meta">
-        <p class="paper-venue"><em>{{ paper.venue | escape }}</em>, {{ paper.year }}{% if paper.preprint %} <span class="preprint">· Preprint</span>{% endif %}</p>
+        <p class="paper-venue"><em>{{ paper.venue | escape }}</em>, {{ paper.year }}{% if paper.to_appear %} (to appear){% elsif paper.preprint %} <span class="preprint">· Preprint</span>{% endif %}</p>
         <span class="meta-divider" aria-hidden="true">/</span>
         <a href="{{ paper.url | escape }}" aria-label="Read {{ paper.title | escape }}">Paper</a>
       </div>
